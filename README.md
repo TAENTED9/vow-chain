@@ -72,7 +72,7 @@ copy.
 
 ## Live demo & on-chain proof
 
-- **Live app:** *<!-- TODO: paste Vercel URL after deploy -->*
+- [**Live app:**](https://vow-chain.vercel.app)
 - **Example on-chain commitment tx:**
   [`0x38483c38…2e3ebdf`](https://chainscan-galileo.0g.ai/tx/0x38483c3852356b6ed90e6bdf20165eb2c652734e9faae4a53906eb5282e3ebdf)
   on [0GScan (Galileo)](https://chainscan-galileo.0g.ai) — a real Vowchain record
